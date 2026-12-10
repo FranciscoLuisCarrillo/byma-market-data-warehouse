@@ -1,4 +1,5 @@
 # 🏛️ BYMA Market Data Warehouse & Automated SQL Pipeline
+[![Probar App en Vivo](https://img.shields.io/badge/🚀_Demo_en_Vivo-Streamlit_Cloud-FF4B4B?style=for-the-badge)](https://byma-data-warehouse.streamlit.app)
 
 Data Warehouse financiero automatizado del mercado argentino construido bajo **Arquitectura Medallion (`Bronze` → `Silver` → `Gold`)**, con orquestación diaria en **GitHub Actions**, almacenamiento columnar en **Parquet / DuckDB** e indicadores técnicos calculados mediante **SQL analítico avanzado**.
 
